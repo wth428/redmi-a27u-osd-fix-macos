@@ -1,0 +1,13 @@
+/build/
+/dist/
+*.app/
+*.dSYM/
+.DS_Store
+*.zip
+*.bin
+*.edid
+*.json
+*.jsonl
+*.log
+*.pem
+.env*
